@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "scenario": "creative-writing",
+    "mode": "single-shot",
+    "label": "m4-max-64gb-40gpu omlx",
+    "backend": "omlx",
+    "model_info": {
+      "name": "Qwen3.5-35B-A3B-4bit",
+      "format": "mlx"
+    },
+    "runs": 1,
+    "max_tokens": 2000,
+    "cold": false,
+    "warm_up_time": 0.139,
+    "system": {
+      "os": "Darwin",
+      "os_version": "27.2.1",
+      "arch": "arm64",
+      "chip": "Apple M4 Max",
+      "memory_gb": 64,
+      "cpu_cores": 16,
+      "cpu_cores_performance": 12,
+      "cpu_cores_efficiency": 4,
+      "gpu_cores": 40,
+      "gpu_wired_limit_mb": 0
+    },
+    "timestamp": "2026-11-30T21:06:36"
+  },
+  "results": [
+    {
+      "turn": 1,
+      "run": 1,
+      "ctx_tokens_est": 57,
+      "new_tokens_est": 29,
+      "ttft": 0.505,
+      "gen_time": 2.329,
+      "gen_tps": 9.9,
+      "total": 2.834,
+      "output_tokens": 23,
+      "_response": "In the belly of the earth where the light never breaks,\nA silent cathedral of steel and silicon wakes.\nA million tiny fans spin their cold, breathless song,\nA low, vibrating hum where the wires belong.\nHere in the damp dark, the air is still and thick,\nWhile the world above sleeps in the soft, shifting thick.\nThis is the archive of the unspoken and the known,\nWhere the digital ghosts of the living are thrown.\nSee the blinking blue eyes in rows that never end,\nHolding the laughter of a child who has left the friend.\nA video of a wedding, frozen in the static stream,\nA voice message from the father, a broken, rhythmic dream.\nThey hum the tune of a baby's first step,\nA digital heartbeat that refuses to stop or step back.\nIn the shadowy aisles, the hard drives spin and spin,\nPreserving the warmth of a world grown thin.\nA photo of a kitchen where the coffee spills,\nA recording of rain that the earth never kills.\nThe temperature is kept at a chill to preserve the past,\nWhile the dust of centuries gathers in the vast.\nThey store the emails that were never sent away,\nThe secrets of a family that cannot find a way\nTo leave the basement of memory, cold and deep,\nWhere the promises of the ancestors are kept.\nA server rack stands like a pillar of the night,\nHolding the weight of the lost and the bright.\nNo sun can touch this place of quiet, humming care,\nNo wind can blow the data from its heavy, silent lair.\nIt is the lighthouse in the subterranean sea,\nGuiding the family back to the memories of glee.\nAs the power cycles on, the fans begin to roar,\nEchoing the voices of the ones who are no more.\nA choir of circuits singing a song of survival,\nKeeping the family's history and heart alive and vital.",
+      "_user": "Write a poem about a mass of servers humming in a dark basement, keeping a family's memories alive. At least 30 lines."
+    },
+    {
+      "turn": 2,
+      "run": 1,
+      "ctx_tokens_est": 60,
+      "new_tokens_est": 32,
+      "ttft": 0.223,
+      "gen_time": 3.299,
+      "gen_tps": 9.7,
+      "total": 3.522,
+      "output_tokens": 32,
+      "_response": "In the valley of Silicon Creek, where the river ran with liquid code and the willows hummed with fiber-optic light, lived a tortoise named Barnaby. Barnaby was small, his shell a patchwork of rusted copper and reclaimed glass, but his mind was a slow, deep well of patience. While the hares of the forest raced about on lightning-fast racing bikes, plugged into cloud servers that blinked with neon urgency, Barnaby spent his years soldering microscopic circuits onto mossy leaves.\n\nHe did not build a racer. He built a mind.\n\nBarnaby's computer was a humble thing, no larger than a walnut. It ran on a single, glowing moss-leaf battery and processed data at the pace of a turning leaf. When the hares' gaming rigs\u2014vast, humming monoliths that required cooling fans and nightly reboots\u2014rendered the sky in four hundred billion colors, Barnaby's device simply showed the sky as it was: green, blue, and slow.\n\nThe hares mocked him. \"Look at the lag!\" laughed a hare named Quick, his eyes flashing with the frantic blue of real-time ray tracing. \"Your machine takes a century to load a single frame! My rig processes a billion calculations per second, yet I must sleep, recharge, and cool down, or my circuits fry!\"\n\nBarnaby said nothing. He just let his tiny machine hum a soft, steady tune.\n\nWeeks turned into seasons. The hares' rigs began to overheat; the great fans of their gaming towers screamed in protest, and the energy grids of the forest buckled under the weight of their eternal play. One by one, the hares collapsed, their screens going dark, forced into long, exhausted sleeps to recover their power cells.\n\nBarnaby's computer, however, did not blink. It did not crash. It did not need to sleep.\n\nWhile the forest slept, waiting for the sun to recharge the hares' solar banks, Barnaby's walnut-sized mind kept working. It counted the falling leaves. It mapped the shifting shadows. It stored the history of the river's flow, one grain of data at a time, without ever asking for a pause.\n\nWhen the morning sun finally broke and the hares woke, blinking and sluggish, their systems still rebooting, they saw Barnaby at the edge of the creek. His tiny screen displayed a perfect, unwavering picture of the world that had been there all night, untouched by fatigue, unyielding in its quiet persistence.\n\nThe hare Quick slumped against his cooling tower, panting. \"I run faster,\" he whispered, \"but you never stop.\"\n\nBarnaby smiled, his slow eyes reflecting the endless, unbroken stream of his own making. \"Speed is a sprint,\" he said softly, \"but patience is the whole road.\"",
+      "_user": "Write a short fable about a tortoise who built a tiny computer that was slower than the hare's gaming rig but never needed to rest."
+    },
+    {
+      "turn": 3,
+      "run": 1,
+      "ctx_tokens_est": 58,
+      "new_tokens_est": 31,
+      "ttft": 0.14,
+      "gen_time": 1.914,
+      "gen_tps": 9.9,
+      "total": 2.054,
+      "output_tokens": 19,
+      "_response": "The dust has settled thick upon the shelf,\nA century of silence, deep and deep.\nA single sheet of silver, yellowed, self,\nLies crumpled in a paper, half asleep.\nNo screen to glow, no pixel, no display,\nJust chemical ghosts of light and shadow cast,\nThe final breath of ink and sunlight day,\nBefore the world went digitized and vast.\n\nA hand holds it, a trembling, ancient thing,\nOf father, son, and dog beside a stone,\nThe grain is rough, the colors slightly sting,\nWith edges torn where time had made its own\nA jagged path of rust and fading blue,\nThe moment caught before the stream ran dry.\nNo data stream could hold this fragile view,\nNo cloud could keep the scent of yesterday.\n\nIt speaks of hands that touched the developing tray,\nOf acid fumes and rushing, heavy water,\nThe human touch that turned the light to gray,\nThe paper weight that gave the scene its stature.\nNow, only whispers remain in the air,\nOf voices lost to servers and to code,\nA final, physical, fragile, heavy care,\nThe last thing paper ever was, to hold.\n\nI trace the ridge of hair, the smile's slight curve,\nA world that ended in the year of old,\nWhere things were built to break and to deserve,\nBefore the story turned to pure cold.\nThe photograph remains, the only truth,\nA paper dream that time could not erase,\nThe final proof of life and human truth,\nFound in the dark, of quiet, dusty place.",
+      "_user": "Write a poem about the last photograph ever printed on paper, found in an attic a hundred years from now. At least 25 lines."
+    }
+  ]
+}
